@@ -43,7 +43,6 @@ export default function Preloader({ onReveal, onDone }) {
     <div className="preloader" ref={ref} aria-hidden="true">
       <div className="preloader__header">
         <em>MyPortfolio</em>
-        <span>01 / 06</span>
       </div>
       <div className="preloader__inner">
         <p className="preloader__message">
