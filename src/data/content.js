@@ -53,7 +53,7 @@ export const profile = {
   ],
   stats: [
     { value: 3, suffix: '+', label: 'Years studying IT' },
-    { value: 12, suffix: '', label: 'Projects completed' },
+    { get value() { return works.length }, suffix: '', label: 'Projects showcased' },
     { value: 3, label: 'Course certificates' },
   ],
   socials: [
